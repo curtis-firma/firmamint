@@ -113,7 +113,6 @@ export class OptimismRollup {
   async getStatus(): Promise<RollupStatus> {
     try {
       const blockNumber = await this.l2Provider.getBlockNumber();
-      const network = await this.l2Provider.getNetwork();
 
       return {
         isHealthy: true,

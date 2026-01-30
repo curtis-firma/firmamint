@@ -33,7 +33,7 @@ export class StageManager {
   async executeAll(): Promise<boolean> {
     console.log('Starting stage execution...');
     
-    for (const [name, stage] of this.stages) {
+    for (const [name] of this.stages) {
       const success = await this.executeStage(name);
       if (!success) {
         console.error(`Stage ${name} failed. Stopping execution.`);

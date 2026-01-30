@@ -32,7 +32,7 @@ export class AgenticProgrammer {
   /**
    * Analyze code for issues and improvements
    */
-  async analyzeCode(code: string, language: string): Promise<CodeAnalysis> {
+  async analyzeCode(code: string, _language: string): Promise<CodeAnalysis> {
     console.log('Analyzing code...');
 
     // Simple analysis based on code structure
