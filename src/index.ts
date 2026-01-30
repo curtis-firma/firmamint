@@ -83,7 +83,7 @@ export class FirmamintL2 {
 
     if (success) {
       // Get rollup from stage data
-      const rollupData = this.stageManager.getStageData('RollupDeployment');
+      const rollupData = this.stageManager.getStageData('RollupDeployment') as { rollup?: OptimismRollup };
       if (rollupData && rollupData.rollup) {
         this.rollup = rollupData.rollup;
       }

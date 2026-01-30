@@ -77,13 +77,13 @@ L1_CHAIN_ID=31337
 L2_CHAIN_ID=901
 ```
 
-#### Optimism Goerli Testnet
+#### Optimism Sepolia Testnet
 ```env
-NETWORK=goerli
-L1_RPC_URL=https://goerli.infura.io/v3/YOUR_KEY
-L2_RPC_URL=https://goerli.optimism.io
-L1_CHAIN_ID=5
-L2_CHAIN_ID=420
+NETWORK=sepolia
+L1_RPC_URL=https://sepolia.infura.io/v3/YOUR_KEY
+L2_RPC_URL=https://sepolia.optimism.io
+L1_CHAIN_ID=11155111
+L2_CHAIN_ID=11155420
 ```
 
 #### Optimism Mainnet
@@ -162,10 +162,10 @@ import { OptimismRollup } from 'firmamint';
 import { ethers } from 'ethers';
 
 const config = {
-  l1RpcUrl: 'https://goerli.infura.io/v3/YOUR_KEY',
-  l2RpcUrl: 'https://goerli.optimism.io',
-  l1ChainId: 5,
-  l2ChainId: 420
+  l1RpcUrl: 'https://sepolia.infura.io/v3/YOUR_KEY',
+  l2RpcUrl: 'https://sepolia.optimism.io',
+  l1ChainId: 11155111,
+  l2ChainId: 11155420
 };
 
 const rollup = new OptimismRollup(config);

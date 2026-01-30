@@ -23,11 +23,6 @@ export const OPTIMISM_NETWORKS = {
     l2ChainId: 10,
     l2RpcUrl: 'https://mainnet.optimism.io'
   },
-  goerli: {
-    l1ChainId: 5,
-    l2ChainId: 420,
-    l2RpcUrl: 'https://goerli.optimism.io'
-  },
   sepolia: {
     l1ChainId: 11155111,
     l2ChainId: 11155420,

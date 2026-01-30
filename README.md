@@ -229,7 +229,6 @@ npm test
 - L2: Local Optimism node (port 9545)
 
 ### Testnet
-- Goerli testnet
 - Sepolia testnet
 
 ### Mainnet

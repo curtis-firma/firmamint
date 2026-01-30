@@ -16,7 +16,7 @@ export interface AgentTask {
   id: string;
   type: string;
   description: string;
-  context?: any;
+  context?: unknown;
   priority: number;
 }
 
@@ -28,7 +28,7 @@ export interface AgentResult {
   success: boolean;
   output: string;
   code?: string;
-  artifacts?: Map<string, any>;
+  artifacts?: Map<string, unknown>;
   suggestions?: string[];
 }
 

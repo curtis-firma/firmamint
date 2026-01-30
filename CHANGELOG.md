@@ -29,7 +29,6 @@ All notable changes to the Firmamint L2 project will be documented in this file.
 - **OptimismRollup Class**: Complete L2 rollup management
 - **Network Support**:
   - Optimism Mainnet
-  - Goerli Testnet
   - Sepolia Testnet
   - Local development networks
 - **Bridge Functionality**:

@@ -16,7 +16,7 @@ export interface Stage {
 export interface StageResult {
   success: boolean;
   message: string;
-  data?: any;
+  data?: unknown;
   errors?: string[];
 }
 
@@ -38,5 +38,5 @@ export interface StageContext {
   currentStage: string;
   completedStages: string[];
   failedStages: string[];
-  stageData: Map<string, any>;
+  stageData: Map<string, unknown>;
 }

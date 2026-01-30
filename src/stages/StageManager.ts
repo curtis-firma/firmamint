@@ -128,7 +128,7 @@ export class StageManager {
   /**
    * Get data from a completed stage
    */
-  getStageData(stageName: string): any {
+  getStageData(stageName: string): unknown {
     return this.context.stageData.get(stageName);
   }
 

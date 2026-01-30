@@ -1,4 +1,4 @@
-import { AgentConfig, AgentTask, AgentResult, CodeGenerationRequest, CodeAnalysis } from './types';
+import { AgentConfig, AgentTask, AgentResult, CodeGenerationRequest, CodeAnalysis, CodeIssue } from './types';
 
 /**
  * AgenticProgrammer provides AI-powered code generation and analysis
@@ -201,8 +201,8 @@ module.exports = GeneratedComponent;`
     return suggestions;
   }
 
-  private detectIssues(code: string): any[] {
-    const issues: any[] = [];
+  private detectIssues(code: string): CodeIssue[] {
+    const issues: CodeIssue[] = [];
 
     // Check for common issues
     if (code.includes('console.log')) {
